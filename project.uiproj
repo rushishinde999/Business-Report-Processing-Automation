@@ -1,0 +1,6 @@
+{
+  "Name": "Daily Business Report Processing Automation",
+  "ProjectType": "Process",
+  "Description": "Daily Business Report Processing Automation Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}
